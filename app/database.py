@@ -10,6 +10,9 @@ engine = create_engine(url=DATABASE_URL)
 
 SessionLocal = sessionmaker(autocommit=False,autoflush=False,bind=engine)
 
-base = declarative_base()
+Base = declarative_base()
+
+
+
 
 
