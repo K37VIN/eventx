@@ -11,7 +11,7 @@ class Payment(Base):
 
     booking_id = Column(Integer,ForeignKey("bookings.id"),nullable=False)
 
-    razorpay_order_id = Column(String,nullable=False)
+    razorpay_order_id = Column(String,nullable=True)
 
     razorpay_payment_id = Column(String,nullable=True)
 
