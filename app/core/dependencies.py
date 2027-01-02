@@ -38,7 +38,7 @@ def get_current_user(token:str=Depends(oauth2_scheme),db:Session=Depends(get_db)
     return user
 
 
-def required_roles(allowed_roles:list[str]):
+def required_role(allowed_roles:list[str]):
     def role_checker(current_user:User = Depends(get_current_user)):
         if current_user.role not in allowed_roles:
             raise HTTPException(status=403,detail="You are forbidden to perform this action")
